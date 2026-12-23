@@ -1,0 +1,6 @@
+{
+  "name": "VGT Performance Analytics",
+  "description": "Precision Variable Geometry Turbocharger performance analytics dashboard with interactive statistics, visualizations, engineering insights, and PDF/CSV reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
